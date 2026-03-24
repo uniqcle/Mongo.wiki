@@ -8,7 +8,7 @@
   - [Стадии агрегации](https://github.com/uniqcle/Mongo/wiki/Агрегации-Mongo)  
     * [```match```](https://github.com/uniqcle/Mongo/wiki/Оператор-$match-в-Mongo), 
     * [```project```](https://github.com/uniqcle/Mongo/wiki/Оператор-$project)
-    * [```group```](https://github.com/uniqcle/NodeJS/wiki/Оператор-$group-в-Mongo)
+    * [```group```](https://github.com/uniqcle/Mongo/wiki/Оператор-$group-в-Mongo)
     * [```unwind```]()
     * [```$sort```, ```$limit```, ```$skip```]()
   - Операторы агрегации 

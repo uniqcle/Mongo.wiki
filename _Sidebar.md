@@ -7,7 +7,7 @@
   - [Индексы](https://github.com/uniqcle/Mongo/wiki/Индексы-Mongo) 
   - [Стадии агрегации](https://github.com/uniqcle/Mongo/wiki/Агрегации-Mongo)  
     * [```match```](https://github.com/uniqcle/Mongo/wiki/Оператор-$match-в-Mongo), 
-    * [```project```](https://github.com/uniqcle/NodeJS/wiki/Оператор-$project)
+    * [```project```](https://github.com/uniqcle/Mongo/wiki/Оператор-$project)
     * [```group```](https://github.com/uniqcle/NodeJS/wiki/Оператор-$group-в-Mongo)
     * [```unwind```]()
     * [```$sort```, ```$limit```, ```$skip```]()

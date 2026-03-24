@@ -17,5 +17,5 @@
     * [дата](https://github.com/uniqcle/Mongo/wiki/Операции-над-датами-Mongo)
     * [массивы](https://github.com/uniqcle/Mongo/wiki/Операции-над-массивами-Mongo)
     * [сравнения](https://github.com/uniqcle/Mongo/wiki/Операции-сравнения-Mongo) ```$eq```, ```$ne```, ```$gt```, ```$gte```, ```$lt```, ```$lte```, ```$in```, ```$nin```
-    * [логические](https://github.com/uniqcle/NodeJS/wiki/Логические-операции-Mongo) ```$cond```, ```$switch```, ```$ifNull```, ```$and```, ```$or```, ```$not```, ```$nor``` 
+    * [логические](https://github.com/uniqcle/Mongo/wiki/Логические-операции-Mongo) ```$cond```, ```$switch```, ```$ifNull```, ```$and```, ```$or```, ```$not```, ```$nor``` 
     * [преобразование типов](https://github.com/uniqcle/NodeJS/wiki/Преобразование-типов-Mongo)

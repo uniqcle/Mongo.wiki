@@ -13,7 +13,7 @@
     * [```$sort```, ```$limit```, ```$skip```]()
   - Операторы агрегации 
     * [арифметические](https://github.com/uniqcle/Mongo/wiki/Арифметические-операции-Mongo) ```$add```, ```$subtract```, ```$multiply```, ```$divide```, ```$ceil```, ```$floor```, ```$round``` 
-    * [строковые](https://github.com/uniqcle/NodeJS/wiki/Операции-со-строками-Mongo) 
+    * [строковые](https://github.com/uniqcle/Mongo/wiki/Операции-со-строками-Mongo) 
     * [дата](https://github.com/uniqcle/NodeJS/wiki/Операции-над-датами-Mongo)
     * [массивы](https://github.com/uniqcle/NodeJS/wiki/Операции-над-массивами-Mongo)
     * [сравнения](https://github.com/uniqcle/NodeJS/wiki/Операции-сравнения-Mongo) ```$eq```, ```$ne```, ```$gt```, ```$gte```, ```$lt```, ```$lte```, ```$in```, ```$nin```

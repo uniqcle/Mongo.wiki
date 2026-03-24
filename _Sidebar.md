@@ -6,7 +6,7 @@
      * [Удаление (```deleteOne```, ```deleteMany```)](https://github.com/uniqcle/Mongo/wiki/Удаление-документов-(deleteOne,-deleteMany))
   - [Индексы](https://github.com/uniqcle/Mongo/wiki/Индексы-Mongo) 
   - [Стадии агрегации](https://github.com/uniqcle/Mongo/wiki/Агрегации-Mongo)  
-    * [```match```](https://github.com/uniqcle/NodeJS/wiki/Оператор-$match-в-Mongo), 
+    * [```match```](https://github.com/uniqcle/Mongo/wiki/Оператор-$match-в-Mongo), 
     * [```project```](https://github.com/uniqcle/NodeJS/wiki/Оператор-$project)
     * [```group```](https://github.com/uniqcle/NodeJS/wiki/Оператор-$group-в-Mongo)
     * [```unwind```]()
